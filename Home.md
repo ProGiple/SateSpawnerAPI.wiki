@@ -17,4 +17,4 @@ SateSpawnerAPI - библиотека для работы со спавнера�
 </repository>
 ```
 
-### Требуется LunaSpring версии 2.7.0 и выше!
+### Требуется [LunaSpring](https://github.com/NovaSparkle/LunaSpring) версии 2.7.0 и выше!
