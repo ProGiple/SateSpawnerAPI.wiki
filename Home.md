@@ -6,7 +6,7 @@ SateSpawnerAPI - библиотека для работы со спавнера�
 <dependency>
       <groupId>com.github.ProGiple</groupId>
       <artifactId>SateSpawnerAPI</artifactId>
-      <version>1.0.5</version>
+      <version>1.0.6</version>
       <scope>provided</scope>
 </dependency>
 ```
@@ -17,4 +17,4 @@ SateSpawnerAPI - библиотека для работы со спавнера�
 </repository>
 ```
 
-### Требуется [LunaSpring](https://github.com/NovaSparkle/LunaSpring) версии 2.7.0 и выше!
+### Требуется [LunaSpring](https://github.com/NovaSparkle/LunaSpring) версии 2.7.3 и выше!
